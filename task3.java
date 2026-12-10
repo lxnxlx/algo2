@@ -1,6 +1,6 @@
 import java.util.Arrays;
 
-public class Main {
+public class task3 {
     public static void main(String[] args) {
         int[] a = {18, 65, 4, 65, 32};
         int[] b = {0, 120, 7, 7};
