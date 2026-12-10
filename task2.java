@@ -1,7 +1,7 @@
 import java.util.ArrayList;
 import java.util.Arrays;
 
-public class Main {
+public class task2 {
     public static void main(String[] args) {
         double[] a = {0.81, 0.21, 0.41, 0.01};
         double[] b = {0.50, 0.49, 0.99};
