@@ -1,6 +1,6 @@
 import java.util.Arrays;
 
-public class Main {
+public class task1 {
     public static void main(String[] args) {
         int[] a = {120045, 120003, 999999};
         int[] b = {7, 100000, 7};
